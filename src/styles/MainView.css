@@ -1,0 +1,57 @@
+main{
+
+    display: flex;
+    height: 100vh;
+}
+
+
+
+
+.Componente3{
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    width: 20%;
+
+    background-color: #cbb8af;
+}
+
+
+
+
+.MainContainer{
+
+    display: flex;
+    flex-direction: column;
+
+    width: 80%;
+
+    padding: 40px;
+
+    gap: 40px;
+    background-color: rgb(247, 243, 240);
+}
+
+
+
+
+.Componente2{
+
+    display: flex;
+
+    justify-content: center;
+
+    gap: 60px;
+
+    flex: 1;
+}
+
+
+
+
+.Componente2 > *{
+
+    width: 35%;
+}
